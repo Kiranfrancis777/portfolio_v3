@@ -16,7 +16,7 @@ em{font-family:var(--serif);font-style:italic;font-weight:400;color:var(--gold2)
 .vig{position:fixed;inset:0;z-index:1;pointer-events:none;background:radial-gradient(120% 90% at 50% 45%,transparent 55%,rgba(2,3,6,.75) 100%)}
 .scan{position:fixed;inset:0;z-index:1;pointer-events:none;opacity:.07;background:repeating-linear-gradient(0deg,#fff 0 1px,transparent 1px 3px)}
 #spacer{height:0}
-.js3d #spacer{height:1400vh}
+.js3d #spacer{height:1200vh}
 
 /* preloader (CSS safety hides it after 6s) */
 #pre{position:fixed;inset:0;z-index:100;background:var(--bg);display:grid;place-items:center;animation:preOut .01s 6s forwards}
@@ -36,9 +36,9 @@ em{font-family:var(--serif);font-style:italic;font-weight:400;color:var(--gold2)
 .read{display:none;flex-direction:column;gap:2px;font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;color:var(--mute);padding-top:4px}
 .read #sector{color:var(--ice)}
 .js3d .read{display:flex}
-.rail{position:fixed;right:18px;top:50%;transform:translateY(-50%);z-index:50;display:none;flex-direction:column;gap:6px;align-items:flex-end}
+.rail{position:fixed;right:18px;top:50%;transform:translateY(-50%);z-index:50;display:none;flex-direction:column;gap:0;align-items:flex-end}
 .js3d .rail{display:flex}
-.rail button{all:unset;cursor:pointer;display:flex;align-items:center;gap:10px;font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);padding:6px 0}
+.rail button{all:unset;cursor:pointer;display:flex;align-items:center;gap:10px;font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);padding:5px 0}
 .rail button i{width:8px;height:8px;border-radius:50%;border:1px solid var(--mute);transition:all .3s}
 .rail button span{opacity:0;transform:translateX(8px);transition:all .3s;pointer-events:none}
 .rail button:hover span,.rail button.on span{opacity:1;transform:none}
@@ -163,3 +163,14 @@ html:not(.js3d) .anim{height:260px}
 }
 @media(prefers-reduced-motion:reduce){.cue i{animation:none}}
 html:not(.js3d) .sp[data-k="1"]{display:none}
+
+.rail .sep{height:8px}
+.step{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);z-index:60;display:none;align-items:center;gap:14px;padding:7px 8px;border:1px solid var(--line);border-radius:999px;background:rgba(5,6,10,.68);backdrop-filter:blur(10px);font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.js3d .step{display:flex}
+.step button{all:unset;cursor:pointer;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line);color:var(--ink);transition:all .25s}
+.step button:hover{background:var(--ice);color:#05060a;border-color:var(--ice)}
+.step button:disabled{opacity:.25;pointer-events:none}
+.step button svg{width:14px;height:14px}
+.step .lab{min-width:150px;text-align:center;color:var(--ink);white-space:nowrap}
+.step .lab b{color:var(--ice);font-weight:500;margin-right:8px}
+@media(max-width:900px){.step{bottom:auto;top:12px;left:auto;right:12px;transform:none;padding:5px 6px;gap:8px}.step .lab{min-width:0}.step .lab span{display:none}}
