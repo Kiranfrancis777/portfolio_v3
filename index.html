@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kiran Francis · Inside the Chip</title>
+<meta name="description" content="Portfolio of Kiran Francis, M.Tech student in Microelectronics and VLSI Design at NIT Calicut. Scroll to fly through the die.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="pre" aria-hidden="true"><div class="pre-in"><span class="pre-n" id="preN">0</span><span class="pre-l">powering up the die</span><i class="pre-bar"><b id="preB"></b></i></div></div>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div class="vig" aria-hidden="true"></div>
+<div class="scan" aria-hidden="true"></div>
+
+<header class="hud">
+  <a class="logo" href="#hero">KF<span>.</span></a>
+  <div class="read" id="read" aria-hidden="true"><span id="sector">PACKAGE · OUTSIDE</span><span id="coords">X 0.0 · Y 0.0 · Z 0.0</span></div>
+</header>
+<nav class="rail" id="rail" aria-label="Chip locations"></nav>
+<div class="mini" id="miniWrap" aria-hidden="true"><canvas id="mini" width="320" height="320"></canvas><span>die map · click a sector</span></div>
+<div class="pct mono" id="pct" aria-hidden="true">00%</div>
+
+<main id="stage">
+
+<section class="sp hero on" data-k="0" id="hero">
+  <h1 class="name"><span class="ln">Kiran</span><span class="ln it">Francis</span></h1>
+  <p class="cue mono"><i></i>Scroll to fly inside the chip</p>
+</section>
+
+<section class="sp mid" data-k="1" aria-label="Entering the die">
+  <p class="big">Breaking through<br>the <em>package</em></p>
+</section>
+
+<section class="sp r" data-k="2" id="education">
+  <p class="eyebrow">I/O ring · Education</p>
+  <h2>Where I <em>learn</em></h2>
+  <ul class="edu">
+    <li class="now"><span class="yr">Expected 2028</span><b>M.Tech, Microelectronics and VLSI Design</b><span>National Institute of Technology, Calicut</span></li>
+    <li><span class="yr">2023</span><b>B.Tech, Electrical and Electronics Engineering</b><span>Govt. Model Engineering College, Thrikkakara, Kerala (KTU) · Score 8.67</span></li>
+    <li><span class="yr">2018</span><b>Class XII</b><span>St. Joseph's HSS Pullurampara, Kerala · 95.3%</span></li>
+    <li><span class="yr">2016</span><b>Class X</b><span>Marian English Medium School, Anakkampoyil, Kerala · Score 10</span></li>
+  </ul>
+</section>
+
+<section class="sp l wide" data-k="3" id="experience">
+  <p class="eyebrow">Multilayer PCB stack · Experience</p>
+  <h2>Hands on <em>hardware</em></h2>
+  <div class="role"><span class="mono co">Techolution India Pvt Ltd.</span><b>Electronics Hardware Engineering Intern</b><span class="mo"><em id="mo">8</em> months</span></div>
+  <ul class="bul">
+    <li>Led research and development work on robotic systems, including the design of PCBs for their electronics, using EDA tools such as Altium Designer.</li>
+    <li>Built fully functional multilayer PCBs with complete schematics and layout, and carried out all physical verification, including LVS and DRC.</li>
+    <li>Created essential hardware components that formed the foundation for robust robotic systems.</li>
+    <li>Assembled hardware components into working electronic systems.</li>
+    <li>Tested and debugged hardware to ensure the functionality and reliability of the electronic systems.</li>
+  </ul>
+  <div class="chips"><span>Altium Designer</span><span>KiCad</span></div>
+</section>
+
+<!-- PROJECTS: six macros -->
+<section class="sp r proj" data-k="4" id="projects">
+  <div class="ptop"><span class="mono">Macro 01 / 06</span><span class="pill">Individual project</span><span class="pill">VLSI</span><span class="pill ok">DRC clean</span><span class="pill ok">LVS clean</span></div>
+  <h3>Design and Layout Implementation of a 4-bit Array Multiplier</h3>
+  <div class="anim"><div class="av" data-a="mult" role="img" aria-label="Array multiplier computing A times B, with clickable operand bits"></div>
+    <div class="over"><ul><li>Designed a 4-bit array multiplier in CMOS logic at transistor level, using hierarchical gate-based construction.</li><li>Built inverter, NAND and XOR gates, then used them to make full adders and a 4-bit ripple-carry adder architecture.</li><li>Completed the full-custom layout and reached DRC and LVS clean verification in GPDK090.</li></ul><div class="chips"><span>CMOS GPDK090</span><span>Cadence Virtuoso</span><span>Spectre</span><span>DRC/LVS</span></div></div></div>
+  <button class="more" type="button" aria-expanded="false"><span>Details</span><i></i></button>
+</section>
+
+<section class="sp l proj" data-k="5">
+  <div class="ptop"><span class="mono">Macro 02 / 06</span><span class="pill">Individual project</span><span class="pill">VLSI</span></div>
+  <h3>Design and Analysis of a 6T SRAM Bitcell for Read Stability and Write-Ability</h3>
+  <div class="anim"><div class="av" data-a="sram" role="img" aria-label="6T SRAM cell write, hold and read cycle"></div>
+    <div class="over"><ul><li>Designed a standard 6T SRAM bitcell in CMOS at transistor level, using two cross-coupled inverters and two NMOS access transistors.</li><li>Sized the PMOS pull-up, NMOS pull-down and NMOS access transistors to meet read stability (cell ratio) and write-ability (pull-up ratio) constraints.</li><li>Ran DC analysis to plot the butterfly curve of the internal storage nodes and extracted the Static Noise Margin (SNM).</li></ul><div class="chips"><span>6T SRAM</span><span>CMOS</span><span>DC analysis</span><span>Butterfly curve</span><span>SNM</span></div></div></div>
+  <button class="more" type="button" aria-expanded="false"><span>Details</span><i></i></button>
+</section>
+
+<section class="sp r proj" data-k="6">
+  <div class="ptop"><span class="mono">Macro 03 / 06</span><span class="pill">Team of 3</span><span class="pill live">Ongoing</span></div>
+  <h3>FSM-Based Keypad Calculator on the ZedBoard FPGA with OLED Display</h3>
+  <div class="anim"><div class="av" data-a="fsm" role="img" aria-label="Keypad calculator finite state machine"></div>
+    <div class="over"><ul><li>Will deliver fully synthesizable Verilog modules for the control FSM and the arithmetic datapath.</li><li>Built entirely from small, hand-written finite state machines connected by simple handshakes: a keypad scanner, a calculator controller, a binary-to-BCD converter and an OLED display controller.</li></ul><div class="chips"><span>Verilog HDL</span><span>Xilinx Vivado</span><span>ZedBoard FPGA</span><span>Digilent Pmod KYPD 4×4</span></div></div></div>
+  <button class="more" type="button" aria-expanded="false"><span>Details</span><i></i></button>
+</section>
+
+<section class="sp l proj" data-k="7">
+  <div class="ptop"><span class="mono">Macro 04 / 06</span><span class="pill">Individual project</span></div>
+  <h3>Timing-Constrained Implementation of the Non-Restoring Square Root Algorithm</h3>
+  <div class="anim"><div class="av" data-a="sqrt" role="img" aria-label="Non-restoring square root steps with clickable switches and a seven-segment output"></div>
+    <div class="over"><ul><li>Developed synthesizable Verilog RTL for a 4-bit non-restoring square root algorithm and verified all 16 input cases.</li><li>Implemented the design on the Basys 3 FPGA, with switch inputs and real-time output on 7-segment displays.</li></ul><div class="chips"><span>Verilog HDL</span><span>Xilinx Vivado</span><span>Basys 3 FPGA</span></div></div></div>
+  <button class="more" type="button" aria-expanded="false"><span>Details</span><i></i></button>
+</section>
+
+<section class="sp r proj" data-k="8">
+  <div class="ptop"><span class="mono">Macro 05 / 06</span><span class="pill">Team of 4</span></div>
+  <h3>Fully Autonomous Robotic Lawn Mower</h3>
+  <div class="anim"><div class="av" data-a="mower" role="img" aria-label="Autonomous lawn mower avoiding an obstacle"></div>
+    <div class="over"><ul><li>Uses a Raspberry Pi as the central processing unit and applies computer vision techniques for navigation.</li><li>Combines ultrasonic and infrared sensors to detect obstacles and navigate precisely, with intelligent power management that optimizes battery use for longer autonomous operation.</li></ul><div class="chips"><span>Raspberry Pi 4</span><span>Arduino UNO</span><span>L298 motor driver</span><span>OpenCV</span><span>Camera &amp; sensors</span><span>Solar panel</span></div></div></div>
+  <button class="more" type="button" aria-expanded="false"><span>Details</span><i></i></button>
+</section>
+
+<section class="sp l proj" data-k="9">
+  <div class="ptop"><span class="mono">Macro 06 / 06</span><span class="pill">Team of 4</span></div>
+  <h3>Multi-feed Instant Home Automation IoT System</h3>
+  <div class="anim"><div class="av" data-a="iot" role="img" aria-label="Phone app, ESP8266 and appliances with command and feedback packets"></div>
+    <div class="over"><ul><li>Built a multi-feed home automation system with bi-directional control.</li></ul><div class="chips"><span>ESP8266</span><span>IoT</span><span>Blynk</span></div></div></div>
+  <button class="more" type="button" aria-expanded="false"><span>Details</span><i></i></button>
+</section>
+
+<section class="sp r" data-k="10" id="skills">
+  <p class="eyebrow">Standard cell array · Skills &amp; tools</p>
+  <h2>What I <em>work with</em></h2>
+  <div class="skg">
+    <div><h4>Core skills</h4><ul><li>Physical Design Flow</li><li>Digital Design</li><li>Physical Verification</li><li>Verilog HDL</li></ul></div>
+    <div><h4>EDA tools &amp; OS</h4><ul><li>Cadence Virtuoso</li><li>Xilinx Vivado</li><li>Basys 3 FPGA</li><li>Altium Designer</li><li>Linux</li></ul></div>
+  </div>
+  <div class="chips foi"><span>Physical Design</span><span>Digital IC Design</span><span>ASIC Design</span><span>Static Timing Analysis</span></div>
+</section>
+
+<section class="sp l wide" data-k="11" id="credentials">
+  <p class="eyebrow">Memory array · Courses &amp; programs</p>
+  <h2>Beyond the <em>classroom</em></h2>
+  <ul class="cred">
+    <li><span class="mono">Coursera · University of Washington</span><b>Machine Learning Specialization</b><span>Certificate received.</span></li>
+    <li><span class="mono">Coursera · Georgia Institute of Technology</span><b>Control of Mobile Robots</b><span>Course completed.</span></li>
+    <li><span class="mono">Harvard University · 2023</span><b>Aspire Leaders Program</b><span>Accepted to the 2023 program, founded and conducted by Harvard University.</span></li>
+    <li><span class="mono">Stanford Existential Risk Initiative</span><b>SERI MATS online training phase</b><span>Accepted to the online training phase led by John Wentworth.</span></li>
+  </ul>
+</section>
+
+<section class="sp mid" data-k="12" id="contact">
+  <p class="eyebrow ctr">Output pads · Contact</p>
+  <h2 class="cbig">Let's build<br>something <em>in silicon</em></h2>
+  <div class="icons">
+    <span class="ico" role="img" aria-label="Email"><svg viewBox="0 0 24 24" width="34" height="34" fill="currentColor" aria-hidden="true"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/></svg></span>
+    <span class="ico" role="img" aria-label="Phone"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span>
+    <span class="ico" role="img" aria-label="LinkedIn"><svg viewBox="0 0 24 24" width="30" height="30" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></span>
+  </div>
+  <p class="foot mono">Kiran Francis // M.Tech VLSI // NIT Calicut // © 2026</p>
+</section>
+</main>
+<div id="spacer" aria-hidden="true"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+<script src="js/scene.js"></script>
+<script src="js/anims.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
