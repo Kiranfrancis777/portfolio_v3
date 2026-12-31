@@ -47,7 +47,7 @@ em{font-family:var(--serif);font-style:italic;font-weight:400;color:var(--gold2)
 .mini{position:fixed;left:var(--pad);bottom:20px;z-index:50;display:none;flex-direction:column;gap:6px;opacity:0;transition:opacity .6s}
 .js3d .mini{display:flex}
 .mini.show{opacity:1}
-.mini canvas{width:118px;height:118px;border:1px solid var(--line);border-radius:10px;background:rgba(5,6,10,.7);backdrop-filter:blur(6px);cursor:pointer}
+.mini canvas{width:206px;height:60px;border:1px solid var(--line);border-radius:10px;background:rgba(5,6,10,.7);backdrop-filter:blur(6px);cursor:pointer}
 .mini span{font-family:var(--mono);font-size:9px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
 .pct{position:fixed;right:var(--pad);bottom:20px;z-index:50;display:none}
 .js3d .pct{display:block}
@@ -174,3 +174,16 @@ html:not(.js3d) .sp[data-k="1"]{display:none}
 .step .lab{min-width:150px;text-align:center;color:var(--ink);white-space:nowrap}
 .step .lab b{color:var(--ice);font-weight:500;margin-right:8px}
 @media(max-width:900px){.step{bottom:auto;top:12px;left:auto;right:12px;transform:none;padding:5px 6px;gap:8px}.step .lab{min-width:0}.step .lab span{display:none}}
+
+.crumbs{position:fixed;top:18px;left:50%;transform:translateX(-50%);z-index:55;display:none;gap:4px;padding:5px;border:1px solid var(--line);border-radius:999px;background:rgba(5,6,10,.66);backdrop-filter:blur(10px)}
+.js3d .crumbs{display:flex}
+.crumbs button{all:unset;cursor:pointer;padding:7px 14px;border-radius:999px;font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);transition:all .3s;white-space:nowrap}
+.crumbs button:hover{color:var(--ink)}
+.crumbs button.on{background:var(--gold2);color:#1a1405}
+.entering{position:fixed;left:50%;top:40%;transform:translate(-50%,-50%) scale(.96);z-index:45;text-align:center;pointer-events:none;opacity:0;transition:opacity .35s,transform .5s cubic-bezier(.2,.7,.2,1);width:min(90vw,900px);text-shadow:0 2px 30px rgba(0,0,0,.9),0 0 60px rgba(0,0,0,.8)}
+.entering.show{opacity:1;transform:translate(-50%,-50%) scale(1)}
+.e-k{color:var(--ice)}
+.e-t{font-family:var(--serif);font-size:clamp(46px,8vw,110px);line-height:1;color:var(--ink);margin:10px 0}
+.e-t em{color:var(--gold2)}
+.e-s{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink);opacity:.8}
+@media(max-width:900px){.crumbs{display:none}.entering{top:34%}}
